@@ -1,0 +1,17 @@
+# Copy to config.yaml and edit. Keep your real profile out of git (see .gitignore).
+profile_file: examples/profile.example.md
+
+boards:
+  greenhouse: [databricks, appian, natera, instacart, coinbase, reddit, gleanwork]
+  ashby: [cohere, sardine, headway, langchain, conductorai, hopper, n8n]
+  lever: [palantir, thinkahead]
+
+rules:
+  allowed_regions: [washington, "d.c.", dc, virginia, maryland, arlington, reston, mclean, tysons]
+  allow_remote_us: true
+  min_base_pay: 140000
+  reject_active_clearance: true
+
+min_score: 65      # skip roles Claude scores below this
+max_assess: 25     # cap on Claude calls per run
+packets_dir: packets
